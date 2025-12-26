@@ -1,0 +1,12 @@
+/Users/ivysim/Desktop/mysql_to_bigquery/.venv/bin/python: can't open file '/Users/ivysim/Desktop/mysql_to_bigquery/mysql_to_bigquery_full_refresh.py': [Errno 2] No such file or directory
+/Users/ivysim/Desktop/mysql_to_bigquery/.venv/bin/python: can't open file '/Users/ivysim/Desktop/mysql_to_bigquery/mysql_to_bigquery_full_refresh.py': [Errno 2] No such file or directory
+/Users/ivysim/Desktop/mysql_to_bigquery/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/ivysim/Desktop/mysql_to_bigquery/.venv/lib/python3.9/site-packages/google/api_core/_python_version_support.py:252: FutureWarning: You are using a Python version (3.9.6) past its end of life. Google will update google.api_core with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade to the latest Python version, or at least Python 3.10, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+/Users/ivysim/Desktop/mysql_to_bigquery/.venv/lib/python3.9/site-packages/google/cloud/bigquery/_pandas_helpers.py:484: FutureWarning: Loading pandas DataFrame into BigQuery will require pandas-gbq package version 0.26.1 or greater in the future. Tried to import pandas-gbq and got: No module named 'pandas_gbq'
+  warnings.warn(
+An error occurred: module 'importlib.metadata' has no attribute 'packages_distributions'
+Extracted 32784 rows from MySQL table ecommerce.generated_inventory_dataset
+Dropped existing BigQuery table: eda-project-479407.stock_prediction.generated_inventory_dataset
+Loaded 32784 rows into eda-project-479407.stock_prediction.generated_inventory_dataset
